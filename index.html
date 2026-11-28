@@ -1,31 +1,105 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="dark">
-<link rel="icon" type="image/jpeg" href="assets/img-01-9f11f1f6f812.jpg">
-<link rel="apple-touch-icon" href="assets/img-01-9f11f1f6f812.jpg">
-<title>Quote Challenge | Theater 8.0</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Public+Sans:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
-<style>
-:root{
-  --bg:#070a1a; --bg2:#0d1330; --panel:#111838; --panel2:#0b1028;
-  --ink:#fff6dd; --ink-dim:#d8d2bd; --ink-faint:#a9a58f;
-  --gold:#f2c14e; --gold-deep:#d99a1f; --red:#e23b4e; --red-deep:#9e1b30;
-  --teal:#57c7b8; --line:rgba(242,193,78,.28); --line-soft:rgba(255,246,221,.13);
-  --radius:18px;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} }
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
-a{color:var(--gold)}
-img{max-width:100%;display:block}
-.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quote Challenge</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #000;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+
+    .menu-container {
+      position: relative;
+      width: 100%;
+      max-width: 450px; /* Matches vertical mobile/menu proportions */
+      aspect-ratio: 9 / 16;
+      overflow: hidden;
+    }
+
+    .menu-bg {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      user-select: none;
+    }
+
+    /* Invisible clickable link hotspots positioned over each theater label */
+    .theater-link {
+      position: absolute;
+      left: 16%;
+      width: 68%;
+      display: block;
+      text-decoration: none;
+      cursor: pointer;
+      /* Uncomment the line below temporarily if you want to see/adjust the link boxes: */
+      /* background: rgba(255, 255, 255, 0.25); border: 1px dashed #fff; */
+    }
+
+    /* Adjust top & height percentages if you want to fine-tune the click areas */
+    .link-indoor {
+      top: 31.5%;
+      height: 8.5%;
+    }
+
+    .link-drive-in {
+      top: 44.5%;
+      height: 9.5%;
+    }
+
+    .link-out-of-this-world {
+      top: 58.5%;
+      height: 13.5%;
+    }
+  </style>
+</head>
+<body>
+  <main class="menu-container">
+    <img
+      src="image_3ff7c0.jpg"
+      alt="Quote Challenge - Indoor Theater, Drive-In Theater, Out of This World Theater - By: QC Challenger"
+      class="menu-bg"
+    />
+
+    <!-- Fill in the URLs inside href="" later -->
+    <a
+      href=""
+      target="_blank"
+      rel="noopener noreferrer"
+      class="theater-link link-indoor"
+      aria-label="Indoor Theater"
+    ></a>
+
+    <a
+      href=""
+      target="_blank"
+      rel="noopener noreferrer"
+      class="theater-link link-drive-in"
+      aria-label="Drive-In Theater"
+    ></a>
+
+    <a
+      href=""
+      target="_blank"
+      rel="noopener noreferrer"
+      class="theater-link link-out-of-this-world"
+      aria-label="Out of This World Theater"
+    ></a>
+  </main>
+</body>
+</html>
 /* stars */
 .stars{position:fixed;inset:0;pointer-events:none;z-index:0;background:
   radial-gradient(1.5px 1.5px at 12% 18%, #fff 50%, transparent 51%),
