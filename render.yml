@@ -1,4 +1,4 @@
-import "dotenv/config";
+render workflows init --language typescript --template openai-agentimport "dotenv/config";
 import { task, type TaskContext } from "@renderinc/sdk/workflows";
 import OpenAI from "openai";
 import type { ChatCompletionMessageParam, ChatCompletionTool } from "openai/resources/chat/completions";
